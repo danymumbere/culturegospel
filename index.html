@@ -1,0 +1,45 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CultureGospel : Hub Créatif et Théologique Africain</title><meta name="description" content="Répertoire curaté de ressources artistiques africaines, guides de théologie de l'art et outils pour créateurs chrétiens. Mobile-first, accès immédiat."><meta name="keywords" content="gospel, art africain, théologie, louange, créativité, ressources chrétiennes, culture"><link rel="canonical" href="https://danymumbere.github.io/culturegospel/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="CultureGospel : Hub Créatif et Théologique Africain"><meta property="og:description" content="Répertoire curaté de ressources artistiques africaines, guides de théologie de l'art et outils pour créateurs chrétiens. Mobile-first, accès immédiat."><meta property="og:url" content="https://danymumbere.github.io/culturegospel/"><meta property="og:image" content="https://danymumbere.github.io/culturegospel/og.svg"><meta property="og:image:alt" content="CultureGospel : Hub Créatif et Théologique Africain"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="CultureGospel : Hub Créatif et Théologique Africain"><meta name="twitter:description" content="Répertoire curaté de ressources artistiques africaines, guides de théologie de l'art et outils pour créateurs chrétiens. Mobile-first, accès immédiat."><meta name="twitter:image" content="https://danymumbere.github.io/culturegospel/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"CultureGospel : Hub Créatif et Théologique Africain","description":"Répertoire curaté de ressources artistiques africaines, guides de théologie de l'art et outils pour créateurs chrétiens. Mobile-first, accès immédiat.","url":"https://danymumbere.github.io/culturegospel/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body><nav id="main-nav" data-feature="responsive-layout">
+    <button class="menu-toggle" style="display:none;">☰ Menu</button>
+    <div class="nav-links">
+        <button id="nav-accueil" data-feature="navigation-system">Accueil</button>
+        <button id="nav-repertoire" data-feature="navigation-system">Répertoire</button>
+        <button id="nav-theologie" data-feature="navigation-system">Théologie</button>
+        <button id="nav-favoris" data-feature="navigation-system">Favoris</button>
+    </div>
+</nav>
+
+<div id="offline-status" data-feature="offline-cache-ready" style="display:none;">Mode hors-ligne disponible</div>
+
+<section id="main-view">
+    <section id="view-accueil" class="page">
+        <h1>Bienvenue sur CultureGospel</h1>
+        <p>Votre plateforme dédiée à la valorisation des ressources créatives africaines : chants, poésie et arts visuels.</p>
+        <p>Explorez notre répertoire pour découvrir des œuvres inspirantes et approfondir votre compréhension de la théologie de l'art.</p>
+    </section>
+
+    <section id="view-repertoire" class="page" style="display:none;" data-feature="content-filtering">
+        <h2>Répertoire des ressources</h2>
+        <input type="text" id="search-input" placeholder="Rechercher..." data-feature="search-function">
+        <div class="filters">
+            <button id="filter-music" data-feature="content-filtering">Musique</button>
+            <button id="filter-art" data-feature="content-filtering">Art Visuel</button>
+        </div>
+        <ul id="list-container"></ul>
+    </section>
+
+    <section id="view-theologie" class="page" style="display:none;" data-feature="theology-guide-viewer">
+        <h2>Guides Théologiques</h2>
+        <div id="guide-content"></div>
+    </section>
+
+    <section id="view-favoris" class="page" style="display:none;" data-feature="local-storage-favorites">
+        <h2>Mes Favoris</h2>
+        <ul id="list-favoris"></ul>
+    </section>
+</section>
+
+<div id="resource-detail" style="display:none;">
+    <button id="btn-fav-toggle" data-feature="local-storage-favorites">Ajouter aux favoris</button>
+    <button id="btn-share-wa" data-feature="whatsapp-share">Partager sur WhatsApp</button>
+</div>
+<footer class="tlm"><p>Créé par <a href="https://thelampsmark.pages.dev/" target="_blank" rel="noopener">The Lamp's Mark</a></p><p>Cette application est gratuite. Pour la soutenir : mobile money Africell <strong>0906253050</strong></p><p><a href="https://wa.me/?text=CultureGospel%20%3A%20Hub%20Cr%C3%A9atif%20et%20Th%C3%A9ologique%20Africain%20https%3A%2F%2Fdanymumbere.github.io%2Fculturegospel%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdanymumbere.github.io%2Fculturegospel%2F" target="_blank" rel="noopener">Facebook</a> · <button type="button" id="tlm-share">Partager</button></p></footer><script>document.getElementById('tlm-share').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Lien copié'))</script><script type="module" src="js/app.js"></script></body></html>

@@ -1,0 +1,39 @@
+/* Reset basique */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; padding: 1rem; background-color: #f4f4f9; color: #333; }
+
+/* Navigation */
+#main-nav { display: flex; gap: 10px; padding: 1rem; background: #fff; border-bottom: 2px solid #ddd; position: sticky; top: 0; z-index: 100; }
+button { padding: 10px 15px; cursor: pointer; border: none; border-radius: 4px; background: #007bff; color: white; transition: background 0.3s; }
+button:hover { background: #0056b3; }
+button:focus { outline: 2px solid #ffc107; }
+
+/* Pages */
+.page { padding: 20px; background: white; margin-top: 10px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+h1, h2, h3, h4 { margin-bottom: 1rem; color: #2c3e50; }
+p { margin-bottom: 1rem; }
+
+/* Listes */
+#list-container, #list-favoris { list-style: none; margin-top: 10px; }
+#list-container li, #list-favoris li { padding: 12px; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; align-items: center; }
+#list-container li:last-child { border-bottom: none; }
+
+/* Responsive */
+@media (max-width: 600px) {
+    .menu-toggle { display: block !important; width: 100%; margin-bottom: 10px; }
+    .nav-links { display: none; flex-direction: column; gap: 5px; }
+    .nav-links.active { display: flex; }
+    .filters { flex-direction: column; gap: 10px; }
+    button { width: 100%; }
+}
+
+/* Utils */
+#offline-status { background: #e7f3ff; padding: 5px; text-align: center; font-size: 0.8rem; border-radius: 4px; margin-bottom: 10px; }
+.filters { margin: 15px 0; display: flex; gap: 10px; }
+
+/* Typography & Layout Enhancements */
+h1 { font-size: 1.8rem; }
+h2 { font-size: 1.5rem; }
+.page p { color: #555; }
+#resource-detail { padding: 20px; background: #fff; margin-top: 10px; border-radius: 8px; border: 1px solid #ddd; }
+</style>
