@@ -24,6 +24,15 @@ const app = {
             document.querySelector(".nav-links").classList.toggle("active");
         });
 
+        // Offline status
+        const updateOnlineStatus = () => {
+            const status = document.getElementById("offline-status");
+            if (status) status.style.display = navigator.onLine ? "none" : "block";
+        };
+        window.addEventListener("online", updateOnlineStatus);
+        window.addEventListener("offline", updateOnlineStatus);
+        updateOnlineStatus();
+
         // Filtering
         document.getElementById("filter-music").addEventListener("click", () => app.filter("Musique"));
         document.getElementById("filter-art").addEventListener("click", () => app.filter("Art Visuel"));
@@ -47,6 +56,7 @@ const app = {
         const detailView = document.getElementById("resource-detail");
         detailView.style.display = "block";
         detailView.innerHTML = `
+            <button onclick="document.getElementById('resource-detail').style.display='none'">Fermer</button>
             <h3>${res.title}</h3>
             <p>${res.description}</p>
             <button id="btn-fav-toggle">${isFavorite(id) ? "Retirer des favoris" : "Ajouter aux favoris"}</button>
